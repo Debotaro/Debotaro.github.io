@@ -15,7 +15,7 @@ async function expectNoViolations(page: Page) {
 }
 
 const experiences: { name: string; route: string; trigger: (page: Page) => Locator }[] = [
-  { name: 'Portfolio', route: '/', trigger: (page) => page.locator('[data-case="nova"]') },
+  { name: 'Portfolio', route: '/', trigger: (page) => page.locator('[data-key="nova"] .pick') },
   {
     name: 'NOVA',
     route: '/nova-os/app/',

@@ -71,31 +71,36 @@ test('NILA adds a transaction, exports the filtered data and edits a budget', as
     page.getByRole('slider', { name: 'Food & dining monthly budget', exact: true }),
   ).toHaveValue('75000');
 });
-test('Portfolio links all ten projects and category filters work', async ({ page }) => {
+
+test('Design lab groups exam apps and filters the seven entries independently of selected work', async ({
+  page,
+}) => {
   await page.goto('/');
-  await expect(page.locator('.card:visible')).toHaveCount(10);
-  await page.getByRole('button', { name: 'Brand experiences', exact: true }).click();
-  await expect(page.locator('.card:visible')).toHaveCount(3);
-  await expect(page.locator('#project-count')).toContainText('3 brand experiences');
-  await page.getByRole('button', { name: 'Product systems', exact: true }).click();
-  await expect(page.locator('.card:visible')).toHaveCount(7);
-  await expect(page.locator('#project-count')).toContainText('7 product systems');
-  await page.getByRole('button', { name: 'All projects', exact: true }).click();
-  for (const href of [
+  for (const [filter, n] of [
+    ['brand', 3],
+    ['product', 4],
+    ['all', 7],
+  ] as const) {
+    await page.locator('[data-filter=' + filter + ']').click();
+    await expect(page.locator('.row:visible')).toHaveCount(n);
+    await expect(page.locator('#count')).toHaveText(n + ' projects shown');
+    await expect(page.locator('#work article:visible')).toHaveCount(5);
+  }
+  for (const path of [
     'relay-os/',
-    'nova-os/',
+    'nova-os/app/github/',
     'atlas-ops/',
-    'nila-ledger/',
     'aura/',
     'vanta/',
     'rasa/',
     'ssc-chsl/',
-    'rrb-ntpc/',
-    'adre-hs/',
   ])
-    await expect(page.locator(`a.card[href="${href}"]`)).toBeVisible();
+    await expect(
+      page.locator('.launch[href="https://debotaro.github.io/' + path + '"]'),
+    ).toBeVisible();
+  await expect(page.locator('a[href*="nila-ledger"]')).toHaveCount(0);
   expect(
-    await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),
+    await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
   ).toBeTruthy();
 });
 for (const route of [

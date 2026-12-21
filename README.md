@@ -4,11 +4,11 @@
 
 **[View live portfolio](https://debotaro.github.io/)** · **[Download résumé](https://debotaro.github.io/downloads/Deboraj-Sarkar-Resume.pdf)** · **[Read case studies](CASE_STUDIES.md)** · **[Review validation](VALIDATION.md)**
 
-[![Deboraj Sarkar's portfolio: Ideas into interfaces, with the Debotaro D/T identity](previews/portfolio-cover.png)](https://debotaro.github.io/)
+[![Deboraj Sarkar’s portfolio — AI software and automation](previews/portfolio-cover.png)](https://debotaro.github.io/)
 
 A personal portfolio for **Deboraj Sarkar**, also known as **Debotaro**, targeting **AI Software & Automation Developer** opportunities: Python APIs, retrieval and reliable workflows, with a design foundation. He is a Computer Science student based in **Kokrajhar, Assam, India**, pursuing a bachelor's degree at the **University of the People** (June 2025–present). His owner-reported paid experience is **Graphic Designer at Wecanstore.com** (June 2022–July 2023), creating digital banners, social media graphics and marketing materials.
 
-Engineering case studies lead the portfolio, followed by Studio, the portfolio design and **ten independent, working interface concepts**. The established D/T identity, demo routes and eleven legacy case dialogs remain intact. For the earlier interface collection, Deboraj's owner-reported contribution is **visual direction, review and iteration; AI-assisted implementation**. The new EvidenceDesk and FlowLedger projects were developed with Codex assistance under the portfolio mission; their repositories document implementation, executable checks and limits. Debotaro CHSL, Debotaro Rail and Debotaro Assam also include AI-assisted content preparation. Technical descriptions and validation describe project behaviour rather than independent coding, test authorship or prior AI engineering employment.
+[Selected work](https://debotaro.github.io/#work) features EvidenceDesk, Bongaigaon Times, FlowLedger, Nova World and Debotaro Studio. The two client case studies include desktop and phone previews. The [Design lab](https://debotaro.github.io/#lab) has seven entries, including one case study for the three exam apps. All ten original demos retain their URLs. For the earlier interface collection, Deboraj's owner-reported contribution is **visual direction, review and iteration; AI-assisted implementation**. The new EvidenceDesk and FlowLedger projects were developed with Codex assistance under the portfolio mission; their repositories document implementation, executable checks and limits. Debotaro CHSL, Debotaro Rail and Debotaro Assam also include AI-assisted content preparation. Technical descriptions and validation describe project behaviour rather than independent coding, test authorship or prior AI engineering employment.
 
 Seeking **junior and associate software, applied AI and automation roles**, including remote opportunities. Contact: [mail.deborajsarkar@gmail.com](mailto:mail.deborajsarkar@gmail.com). Profiles: [GitHub](https://github.com/Debotaro), [LinkedIn](https://www.linkedin.com/in/deborajsarkar/) and [Dribbble](https://dribbble.com/Debotaro).
 
@@ -29,7 +29,7 @@ The portfolio now includes an additional Studio spotlight, while retaining the p
 
 The spotlight uses an actual running-product capture in `previews/studio-editor.png`. Its links open the publicly verified full Studio application, source and documented case study. The backend uses Cloudflare Workers Free, native WebSockets and a persistent SQLite Durable Object; GitHub Pages hosts this portfolio entry. Public core acceptance passed 23 actual browser cases, eight HTTP/WSS groups and a clean independent build/browser run of the public export. Bounded free Workers AI proposals require explicit review; current source, model and deployment evidence are recorded in the Studio repository. No card, paid provider or billing setup is required.
 
-## Explore the ten demos
+## Explore the ten original demos
 
 Project names open their source folders. Demo links open the published applications.
 

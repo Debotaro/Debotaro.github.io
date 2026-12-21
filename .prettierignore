@@ -12,6 +12,8 @@ reports/
 **/next-env.d.ts
 downloads/
 # Generated self-contained app with embedded fonts and question data.
+# Generated single-file portfolio with embedded images, reports and PDFs.
+/index.html
 ssc-chsl/*.html
 rrb-ntpc/*.html
 adre-hs/*.html
