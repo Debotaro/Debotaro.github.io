@@ -574,7 +574,9 @@ h1{font-size:clamp(2.8rem,14.25vw,6.1rem);margin-block:20px 21px}
 .baseline{order:2;margin-top:-36px;padding-bottom:16px;font-size:.83rem}
 .intro .actions{margin-top:24px;gap:26px}
 .status,.meta{font-size:.75rem}
-.pair,.spotlight{grid-template-columns:1fr}
+.pair,.spotlight{grid-template-columns:minmax(0,1fr)}
+.pair>*,.spotlight>*,.pick,.pick>div,.background>div,.downloads>a{min-width:0;overflow-wrap:anywhere}
+.downloads{grid-template-columns:minmax(0,1fr)}
 .spotlight{padding-block:40px;gap:28px;margin-top:40px}
 .spotlight .frame{grid-row:1}
 .pair{gap:50px}

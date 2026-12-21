@@ -91,9 +91,21 @@ test('Background, availability and verifiable credentials match the updated rés
   }
   for (const width of [320, 390, 768, 1440]) {
     await page.setViewportSize({ width, height: 1000 });
-    expect(
-      await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
-    ).toBeTruthy();
+    // A viewport resize can finish before WebKit has reflowed the embedded fonts and grids.
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+      await new Promise<void>((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+      );
+    });
+    await expect
+      .poll(() =>
+        page.evaluate(() => ({
+          viewport: innerWidth,
+          document: document.documentElement.scrollWidth,
+        })),
+      )
+      .toEqual({ viewport: width, document: width });
     for (const area of await page.locator('#about, #contact, #work, #lab').all()) {
       const bounds = await area.boundingBox();
       expect(bounds).not.toBeNull();
