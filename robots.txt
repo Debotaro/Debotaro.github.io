@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://debotaro.github.io/sitemap.xml

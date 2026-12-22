@@ -8,6 +8,8 @@ const base = production ? path.join(root, 'dist') : root;
 const port = Number(process.env.PORT || 4173);
 const types = {
   '.html': 'text/html; charset=utf-8',
+  '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
   '.css': 'text/css',
   '.js': 'application/javascript',
   '.json': 'application/json',
@@ -53,8 +55,8 @@ http
         file = path.join(file, 'index.html');
       }
       if (!existsSync(file) || !statSync(file).isFile()) {
-        res.writeHead(404, { 'Content-Type': 'text/plain' });
-        res.end('Page not found. Build the apps with npm run build before opening them.');
+        res.writeHead(404, { 'Content-Type': types['.html'] });
+        createReadStream(path.join(base, '404.html')).pipe(res);
         return;
       }
       res.writeHead(200, {
