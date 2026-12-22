@@ -72,36 +72,35 @@ test('NILA adds a transaction, exports the filtered data and edits a budget', as
   ).toHaveValue('75000');
 });
 
-test('Design lab groups exam apps and filters the seven entries independently of selected work', async ({
-  page,
-}) => {
-  await page.goto('/');
-  for (const [filter, n] of [
-    ['brand', 3],
-    ['product', 4],
-    ['all', 7],
+test('Work filters and archive retain the project collection', async ({ page }) => {
+  await page.goto('/work.html');
+  for (const [filter, count] of [
+    ['design', 9],
+    ['development', 9],
+    ['all', 12],
   ] as const) {
-    await page.locator('[data-filter=' + filter + ']').click();
-    await expect(page.locator('.row:visible')).toHaveCount(n);
-    await expect(page.locator('#count')).toHaveText(n + ' projects shown');
-    await expect(page.locator('#work article:visible')).toHaveCount(5);
+    await page
+      .locator('.' + filter + '-btn .btn-click')
+      .evaluate((btn) => (btn as HTMLElement).click());
+    await expect(page.locator('.work-items li.visible')).toHaveCount(count);
+    await page.waitForTimeout(1050);
   }
-  for (const path of [
-    'relay-os/',
-    'nova-os/app/github/',
-    'atlas-ops/',
-    'aura/',
-    'vanta/',
-    'rasa/',
-    'ssc-chsl/',
-  ])
+  await page.goto('/archive.html');
+  for (const slug of [
+    'relay-os',
+    'atlas-ops',
+    'nova-os',
+    'aura',
+    'vanta',
+    'rasa',
+    'ssc-chsl',
+    'rrb-ntpc',
+    'adre-hs',
+  ]) {
     await expect(
-      page.locator('.launch[href="https://debotaro.github.io/' + path + '"]'),
-    ).toBeVisible();
-  await expect(page.locator('a[href*="nila-ledger"]')).toHaveCount(0);
-  expect(
-    await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
-  ).toBeTruthy();
+      page.locator('a[href="https://debotaro.github.io/' + slug + '/"]').first(),
+    ).toBeAttached();
+  }
 });
 for (const route of [
   'relay-os/',

@@ -15,7 +15,6 @@ async function expectNoViolations(page: Page) {
 }
 
 const experiences: { name: string; route: string; trigger: (page: Page) => Locator }[] = [
-  { name: 'Portfolio', route: '/', trigger: (page) => page.locator('[data-key="nova"] .pick') },
   {
     name: 'NOVA',
     route: '/nova-os/app/',
@@ -158,4 +157,22 @@ test('RELAY dark overview retains readable contrast and named priorities', async
   await page.goto('/relay-os/#/overview', { waitUntil: 'networkidle' });
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   await expectNoViolations(page);
+});
+
+test('Portfolio has an accessible initial view and keyboard access to the main content and work', async ({
+  page,
+  browserName,
+}) => {
+  await page.goto('/', { waitUntil: 'networkidle' });
+  await expectNoViolations(page);
+  const skip = page.getByRole('link', { name: 'Skip to content' });
+  if (browserName === 'webkit') await skip.focus();
+  else await page.keyboard.press('Tab');
+  await expect(skip).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#portfolio-main')).toBeFocused();
+  const first = page.locator('a[href="/work/studio.html"]:visible').first();
+  await first.focus();
+  await expect(first).toBeFocused();
+  await expect(first).toHaveAttribute('href', '/work/studio.html');
 });

@@ -4,9 +4,11 @@
 
 **[View live portfolio](https://debotaro.github.io/)** · **[Download résumé](https://debotaro.github.io/downloads/Deboraj-Sarkar-Resume.pdf)** · **[Read case studies](CASE_STUDIES.md)** · **[Review validation](VALIDATION.md)**
 
-[![Deboraj Sarkar’s portfolio — AI software and automation](previews/portfolio-cover.png)](https://debotaro.github.io/)
+[Work](https://debotaro.github.io/work.html) · [About](https://debotaro.github.io/about.html) · [Contact](https://debotaro.github.io/contact.html) · [Archive](https://debotaro.github.io/archive.html)
 
-A personal portfolio for **Deboraj Sarkar**, also known as **Debotaro**, targeting **AI Software & Automation Developer** opportunities: Python APIs, retrieval and reliable workflows, with a design foundation. He is a Computer Science student based in **Kokrajhar, Assam, India**, pursuing a bachelor's degree at the **University of the People** (June 2025–present). His owner-reported paid experience is **Graphic Designer at Wecanstore.com** (June 2022–July 2023), creating digital banners, social media graphics and marketing materials.
+The portfolio presents twelve projects with video previews. Its design and frontend are adapted from [Dennis Snellenberg’s portfolio](https://dennissnellenberg.com/). The hero and About portraits are AI-generated from Deboraj’s photograph. The contact form prepares a draft in your email app. The previous project links continue to work through bookmark redirects.
+
+A personal portfolio for **Deboraj Sarkar**, also known as **Debotaro**, targeting **AI Software & Automation Developer** opportunities: Python APIs, retrieval and reliable workflows, with a design foundation. He is a Computer Science student based in **Bongaigaon, Assam, India**, pursuing a bachelor's degree at the **University of the People** (June 2025–present). His owner-reported paid experience is **Graphic Designer at Wecanstore.com** (June 2022–July 2023), creating digital banners, social media graphics and marketing materials.
 
 [Selected work](https://debotaro.github.io/#work) features EvidenceDesk, Bongaigaon Times, FlowLedger, Nova World and Debotaro Studio. The two client case studies include desktop and phone previews. The [Design lab](https://debotaro.github.io/#lab) has seven entries, including one case study for the three exam apps. All ten original demos retain their URLs. For the earlier interface collection, Deboraj's owner-reported contribution is **visual direction, review and iteration; AI-assisted implementation**. The new EvidenceDesk and FlowLedger projects were developed with Codex assistance under the portfolio mission; their repositories document implementation, executable checks and limits. Debotaro CHSL, Debotaro Rail and Debotaro Assam also include AI-assisted content preparation. Technical descriptions and validation describe project behaviour rather than independent coding, test authorship or prior AI engineering employment.
 
@@ -23,7 +25,7 @@ Complete source and reproducible setup: [EvidenceDesk](https://github.com/Debota
 
 [Open live Studio](https://debotaro-studio.debotaro-studio.workers.dev) · [Read the Studio case study](https://github.com/Debotaro/debotaro-studio/blob/main/docs/CASE_STUDY.md) · [View Studio source and local setup](https://github.com/Debotaro/debotaro-studio)
 
-The portfolio's [Studio spotlight](https://debotaro.github.io/#studio) has a direct entry link that keeps its heading below the sticky navigation.
+The [Studio case study](https://debotaro.github.io/work/studio.html) links to the deployed editor and its technical write-up.
 
 The portfolio now includes an additional Studio spotlight, while retaining the portfolio feature, all ten existing demos and their case studies. Debotaro Studio is an original visual application builder for fictional customer-support workspaces, with a documented supported React/TypeScript subset, collaboration, reviewed changes and independent React export. Deboraj's contribution is product direction, visual direction and review; implementation is AI-assisted.
 

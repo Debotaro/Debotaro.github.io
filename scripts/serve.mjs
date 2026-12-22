@@ -15,6 +15,8 @@ const types = {
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.webp': 'image/webp',
+  '.mp4': 'video/mp4',
+  '.otf': 'font/otf',
   '.woff2': 'font/woff2',
   '.ico': 'image/x-icon',
   '.pdf': 'application/pdf',

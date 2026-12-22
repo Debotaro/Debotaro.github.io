@@ -54,6 +54,11 @@ for (const name of [
   'data',
   'downloads',
   'engineering',
+  'work',
+  'about.html',
+  'work.html',
+  'contact.html',
+  'archive.html',
 ])
   cpSync(path.join(root, name), path.join(target, name), { recursive: true });
 cpSync(path.join(root, 'index.html'), path.join(target, 'index.html'));

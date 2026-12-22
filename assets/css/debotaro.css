@@ -1,0 +1,74 @@
+/* Debotaro's photographs and project artwork within the original responsive grid. */
+:root { --color-gray:#8c969e; --color-blue:#425ce1; --color-blue-dark:#3048bf; }
+.home-header .personal-image img { top:12%; height:90%; width:auto; max-width:none; }
+.home-header .personal-image { background:radial-gradient(ellipse at 49% 45%,#aab2b6 0,#939da4 55%,#838e98 100%); }
+.home-header .name-wrap { flex:none; }
+.home-header .name-h1 { width:max-content; }
+.home-header .big-name h1 { font-size:max(9em,17vw); }
+.home-header .big-name .name-wrap .spacer {padding-inline:8vw}
+.credits .wordmark{display:inline-block;width:5.1em;vertical-align:-.26em;margin-left:.15em}
+.btn-left-top .cbd {display:grid;align-items:center}
+.btn-left-top .cbd span {grid-area:1/1;white-space:nowrap;transition:transform var(--animation-primary)}
+.brand-hover{transform:translateX(105%)}
+.btn-left-top:is(:hover,:focus-within) .brand-hover {transform:translateX(0)}
+.btn-left-top:is(:hover,:focus-within) .brand-default {transform:translateX(-105%)}
+.profile-picture {background-size:cover;background-position:center 26%}
+.about-image .single-about-image,
+.about-awwwards .single-image{background:transparent}
+.about-image .single-about-image::before,
+.about-awwwards .single-image::before{display:none}
+.about-image .single-about-image img,
+.about-awwwards .single-image img{display:block;width:100%;height:auto;object-fit:cover;object-position:center 70%}
+.about-image .single-about-image img{aspect-ratio:100/111}
+.about-awwwards .single-image img{aspect-ratio:100/138}
+.about-awwwards .awwwards-badge svg:nth-child(2){width:62%}
+.work-grid .work-items h4 {overflow:visible}
+.large-work-grid .work-items h4 {font-size:clamp(2.5em,4.7vw,6.8em)}
+.project-thumb {background-size:85% auto!important;background-position:center!important;background-repeat:no-repeat!important}
+.tile-image .project-thumb {transition:background-size .75s cubic-bezier(.2,.6,.3,1)}
+.tile-image:hover .project-thumb {background-size:90% auto!important}
+.case-intro-image .project-poster{display:grid;place-items:center}
+.project-poster img{display:block;width:81%;aspect-ratio:1.68;object-fit:cover;object-position:top;border-radius:4px;box-shadow:0 1.4em 3em #1112}
+.section.case-summary .container{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--gap-padding)*2);align-items:start}
+.case-summary h3{font-size:clamp(2em,3.2vw,4em);line-height:1.12;margin:0}
+.case-summary p{max-width:42ch;margin:0;font-size:1.1em;line-height:1.55}
+.product-film .container {max-width:87em}
+.product-film .playpauze {position:relative;overflow:hidden;box-shadow:0 1.3em 3.8em #0002;border-radius:.45em}
+.product-film video,.flow-detail img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.flow-detail img{aspect-ratio:auto}
+.mobile-pair .container{display:flex;justify-content:center;gap:10%}
+.mobile-pair img{display:block;width:34%;height:auto;max-width:25em;border-radius:2vw;box-shadow:0 1em 3em #0002}
+.credits p,#timeSpan{white-space:nowrap}
+.form .email-explanation {font-size:.9em;line-height:1.4;opacity:.75;margin:1.6em 0;max-width:58%}
+.form .draft-help:not([hidden]) {clear:both;display:block;color:white;padding:1.5em 0}
+.draft-help a {color:white;text-decoration:underline}
+.form .draft-help textarea {color:white;background:#ffffff14;display:block;padding:1em;font:inherit;line-height:1.4;width:100%;height:10em;margin:1em 0}
+.draft-help button {font:inherit;color:#191b21;background:white;border:0;border-radius:2em;cursor:pointer;padding:.75em 1.25em}
+.fixed-nav .socials ul,.bottom-footer .socials ul {flex-wrap:wrap}
+.btn-click[role=button]:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(min-width:721px) and (max-aspect-ratio:5/4){
+ .home-header .personal-image img{height:82%;top:18%}
+ .home-header .row .flex-col h4{font-size:clamp(1.25em,2.55vw,2em)}
+}
+@media(max-width:720px){
+ .home-header .big-name .name-wrap .spacer{padding-inline:4vw}
+ .fixed-nav .socials ul,.bottom-footer .socials ul {display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap;width:100%;margin-inline:0}
+ .fixed-nav .socials .btn-link,.bottom-footer .socials .btn-link {font-size:clamp(12px,3.65vw,16px);margin:0}
+ .fixed-nav .socials .btn-link .btn-text,.bottom-footer .socials .btn-link .btn-text{padding-inline:1vw}
+ .about-header {padding-bottom:max(6em,var(--section-padding))}
+ .case-intro .row .flex-col:last-child p{max-width:39vw}
+ .home-header .personal-image img{top:11%;height:95%}
+ .home-header .big-name h1{font-size:clamp(6.2em,31vw,9em)}
+ .section.case-summary .container{grid-template-columns:1fr;gap:1.4em}
+ .project-poster img {width:90%;aspect-ratio:auto}
+ .mobile-pair img{width:43%}
+ .work-tiles .single-tile-wrap h4{font-size:clamp(1.55em,6.5vw,2em)}
+ .loading-words h2.active{font-size:min(9vw,3em)}
+ .case-header h1{font-size:clamp(2.25em,9.2vw,3.25em)}
+ .form .email-explanation{max-width:45%;font-size:.8em}
+ .contact-header .links-wrap a[href^=mailto]{font-size:min(4.5vw,1em)}
+ .next-case-btn h2{font-size:min(9vw,3.25em)}
+}
+@media(max-width:390px){.footer .btn-normal a[href^=mailto] .btn-text{font-size:.86em}}
+
+.skip-work{position:fixed;top:0;left:1rem;background:#fff;color:#151515;z-index:9999999;transform:translateY(-160%);padding:1em}.skip-work:focus{transform:none;outline:3px solid #425ce1;outline-offset:2px}.resume-download{margin-bottom:2rem}.resume-download a,.study-more a{color:inherit;text-decoration:underline;text-underline-offset:.25em}.study-more{margin-top:1em}
