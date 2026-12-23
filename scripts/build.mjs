@@ -59,9 +59,6 @@ for (const name of [
   'work.html',
   'contact.html',
   'archive.html',
-  '404.html',
-  'robots.txt',
-  'sitemap.xml',
 ])
   cpSync(path.join(root, name), path.join(target, name), { recursive: true });
 cpSync(path.join(root, 'index.html'), path.join(target, 'index.html'));
