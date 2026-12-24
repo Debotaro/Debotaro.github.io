@@ -21,10 +21,7 @@ test('Studio remains usable on narrow and wide screens', async ({ page }) => {
   await page.goto('/work/studio.html');
   for (const width of [320, 390, 768, 1440]) {
     await page.setViewportSize({ width, height: 1000 });
-    await expect(page.locator('.next-case-btn')).toHaveAttribute(
-      'href',
-      '/work/bongaigaon-times.html',
-    );
+    await expect(page.locator('.next-case-btn')).toHaveAttribute('href', '/work/flow-ledger.html');
     await expect
       .poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
       .toBe(true);

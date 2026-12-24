@@ -1,10 +1,10 @@
 import { test, expect } from '@playwright/test';
 
 const projects = [
-  'studio',
+  'nova-world',
   'bongaigaon-times',
   'evidence-desk',
-  'nova-world',
+  'studio',
   'flow-ledger',
   'relay',
   'nova',
@@ -96,6 +96,11 @@ test('Portfolio identity, navigation and self-hosted media', async ({ page, requ
   await expect(page).toHaveTitle(/Debotaro.*Deboraj Sarkar/);
   await expect(page.locator('.personal-image img')).toHaveAttribute('alt', /Deboraj Sarkar/);
   await expect(page.locator('.nav-bar a[href="/work.html"]')).toHaveCount(1);
+  for (const selector of ['.work-items a', '.work-tiles a.row']) {
+    expect(
+      await page.locator(selector).evaluateAll((items) => items.map((a) => a.getAttribute('href'))),
+    ).toEqual(projects.slice(0, 2).map((name) => '/work/' + name + '.html'));
+  }
   await page.goto('/about.html');
   for (const filename of ['studio', 'outdoors']) {
     await expect(page.locator('img[src="/assets/img/' + filename + '.png"]')).toHaveCount(1);

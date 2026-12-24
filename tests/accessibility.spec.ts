@@ -171,8 +171,8 @@ test('Portfolio has an accessible initial view and keyboard access to the main c
   await expect(skip).toBeFocused();
   await page.keyboard.press('Enter');
   await expect(page.locator('#portfolio-main')).toBeFocused();
-  const first = page.locator('a[href="/work/studio.html"]:visible').first();
+  const first = page.locator('a[href="/work/nova-world.html"]:visible').first();
   await first.focus();
   await expect(first).toBeFocused();
-  await expect(first).toHaveAttribute('href', '/work/studio.html');
+  await expect(first).toHaveAttribute('href', '/work/nova-world.html');
 });

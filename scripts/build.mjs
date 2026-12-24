@@ -55,6 +55,7 @@ for (const name of [
   'downloads',
   'engineering',
   'work',
+  'nova-world',
   'about.html',
   'work.html',
   'contact.html',
